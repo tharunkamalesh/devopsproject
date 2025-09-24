@@ -1,3 +1,6 @@
+ENV NPM_CONFIG_LEGACY_PEER_DEPS=true
+
+
 # Use Node.js 20 as base image
 FROM node:20
 
