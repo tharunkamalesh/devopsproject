@@ -4,7 +4,7 @@ FROM node:20
 # Set working directory inside container
 WORKDIR /app
 
-# Copy only package files first (to leverage Docker cache)
+# Copy only package files first
 COPY package*.json ./
 
 # Install dependencies, ignoring peer dependency conflicts
@@ -14,7 +14,7 @@ RUN npm install --legacy-peer-deps
 COPY . .
 
 # Build the Next.js app
-RUN npm run build
+RUN npm run build --legacy-peer-deps
 
 # Expose port 3000 to host machine
 EXPOSE 3000
