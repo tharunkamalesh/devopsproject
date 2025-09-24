@@ -4,20 +4,23 @@ FROM node:20
 # Set working directory
 WORKDIR /app
 
-# Copy package files
+# Force npm to ignore peer dependency conflicts
+ENV NPM_CONFIG_LEGACY_PEER_DEPS=true
+
+# Copy package.json and package-lock.json
 COPY package*.json ./
 
-# Install dependencies using legacy peer deps
+# Install dependencies ignoring peer conflicts
 RUN npm install --legacy-peer-deps
 
-# Copy the rest of the project
+# Copy rest of the project
 COPY . .
 
-# Build the Next.js app
+# Build Next.js app
 RUN npm run build --legacy-peer-deps
 
 # Expose port
 EXPOSE 3000
 
-# Start the app
+# Start app
 CMD ["npm", "start"]
