@@ -14,7 +14,8 @@ RUN npm install --legacy-peer-deps
 COPY . .
 
 # Build the Next.js app
-RUN npm run build
+RUN npm install --legacy-peer-deps
+
 
 # Expose port 3000 to host machine
 EXPOSE 3000
