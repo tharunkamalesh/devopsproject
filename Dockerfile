@@ -1,13 +1,13 @@
 # Use Node.js 20 as base image
 FROM node:20
 
-# Set legacy peer deps to avoid conflicts
-ENV NPM_CONFIG_LEGACY_PEER_DEPS=true
-
 # Set working directory inside container
 WORKDIR /app
 
-# Copy only package files first (for caching)
+# Set legacy peer deps for all npm installs
+ENV NPM_CONFIG_LEGACY_PEER_DEPS=true
+
+# Copy only package files first (leverage cache)
 COPY package*.json ./
 
 # Install dependencies
