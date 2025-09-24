@@ -1,26 +1,26 @@
-ENV NPM_CONFIG_LEGACY_PEER_DEPS=true
-
-
 # Use Node.js 20 as base image
 FROM node:20
+
+# Set legacy peer deps to avoid conflicts
+ENV NPM_CONFIG_LEGACY_PEER_DEPS=true
 
 # Set working directory inside container
 WORKDIR /app
 
-# Copy only package files first
+# Copy only package files first (for caching)
 COPY package*.json ./
 
-# Install dependencies, ignoring peer dependency conflicts
-RUN npm install --legacy-peer-deps
+# Install dependencies
+RUN npm install
 
 # Copy the rest of the project files
 COPY . .
 
 # Build the Next.js app
-RUN npm run build --legacy-peer-deps
+RUN npm run build
 
-# Expose port 3000 to host machine
+# Expose port 3000
 EXPOSE 3000
 
-# Start the Next.js app
+# Start the app
 CMD ["npm", "start"]
