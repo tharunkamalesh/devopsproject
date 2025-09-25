@@ -1,4 +1,4 @@
-# Full Stack E-Commerce Clothing Website (My DevOps Version)
+# Full Stack E-Commerce Clothing Website (My DevOps Version):-
 
 This project is a full stack e-commerce website built with Next.js.  
 I cloned the original project and implemented **Docker containerization** and **Railway deployment** to make the website accessible online.  
