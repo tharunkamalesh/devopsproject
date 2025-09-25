@@ -31,15 +31,8 @@ This project helped me practice **web development**, **DevOps workflow**, and **
 
 ### Links
 
-- **Live Site URL (Railway Deployment):** [Your Live Site URL](YOUR_RAILWAY_URL_HERE)
+- **Live Site URL (Railway Deployment):** https://devsopsproject-production.up.railway.app/
 - **GitHub Repository:** [https://github.com/tharunkamalesh/devopsproject](https://github.com/tharunkamalesh/devopsproject)
-
----
-
-### Credit
-
-Original project by [Original Developer / GitLab repository].  
-I cloned this project and added **Docker containerization** and **Railway deployment**.
 
 ---
 
@@ -56,16 +49,19 @@ I cloned this project and added **Docker containerization** and **Railway deploy
 
 ### Built with
 
-- [Next.js](https://nextjs.org/) - React Framework
-- [Sanity](https://www.sanity.io/) - Headless CMS
-- [Stripe](https://stripe.com/) - Payment APIs
-- [Docker](https://www.docker.com/) - Containerization
-- [Railway](https://railway.app/) - Deployment platform
-- HTML5, CSS3, Flexbox, CSS Grid
-- [React Hot Toast](https://react-hot-toast.com/) - Notifications
-- [React Icons](https://react-icons.github.io/react-icons/)
-- [Swiper JS](https://swiperjs.com/) - Slider component
-- [Canvas-Confetti](https://www.npmjs.com/package/canvas-confetti) - Confetti animation
+### Built with
+
+- [Docker](https://www.docker.com/) - Containerization of the application for consistent deployment.
+- [Git](https://git-scm.com/) - Version control for managing code changes.
+- [GitHub](https://github.com/) - Remote repository to host project code.
+- [Railway](https://railway.app/) - Cloud platform to deploy and manage the application.
+- [Node.js](https://nodejs.org/) - Backend runtime environment for the project.
+- [Next.js](https://nextjs.org/) - React framework used in the project.
+- [NPM](https://www.npmjs.com/) - Package manager for JavaScript dependencies.
+- [Personal Access Token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token) - Secure authentication for GitHub pushes.
+- CI/CD concepts - Continuous Integration and Deployment workflow implemented using Docker + Railway.
+
+
 
 ---
 
@@ -100,12 +96,6 @@ I cloned this project and added **Docker containerization** and **Railway deploy
 ## Author
 
 - **THARUN KAMALESH** - Fullstack & DevOps contributor
-
----
-
-## Acknowledgments
-
-A huge thanks to **JavaScript Mastery** YouTube channel, which helped me understand Next.js, Sanity, Stripe, and full stack development concepts.
 
 ---
 
