@@ -47,7 +47,6 @@ This project helped me practice **web development**, **DevOps workflow**, and **
 
 ---
 
-### Built with
 
 ### Built with
 
@@ -75,21 +74,6 @@ This project helped me practice **web development**, **DevOps workflow**, and **
 
 ---
 
-### Continued development
-
-- Add search filter functionality
-- Add newsletter subscription for e-commerce
-- Activate slider function for product sections
-- Improve styling and responsiveness
-
----
-
-### Useful resources
-
-- [UI/UX Design Resources](https://ui8.net/)
-- [Full Stack ECommerce React Application Tutorial by JavaScript Mastery](https://www.youtube.com/watch?v=4mOkFXyxfsU&t=10459s)
-- [Swiper React Components](https://swiperjs.com/react#styles)
-- [Customize Prev/Next Button of Swiper Arrows](https://www.timo-ernst.net/blog/2020/09/12/arrows-in-react-swiper-js-how-to-customize-prev-next-button/)
 
 ---
 
@@ -106,6 +90,3 @@ To run the development server locally:
 ```bash
 npm install
 npm run dev
-
-
-<img width="1919" height="1145" alt="Screenshot 2025-09-25 215951" src="https://github.com/user-attachments/assets/0e06beb1-6b7f-41dc-a416-6f9d05cc2900" />
