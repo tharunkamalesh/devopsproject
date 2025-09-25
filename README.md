@@ -19,7 +19,7 @@ This project helped me practice **web development**, **DevOps workflow**, and **
 ### Screenshots
 
 - Website homepage:
-![Website Homepage]
+![Website Homepage](./assets/homepage.png)
 
 - Docker container running:
 ![Docker Container](./src/assets/docker-screenshot.png)
